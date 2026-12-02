@@ -1,0 +1,1844 @@
+{
+  "slug": "invictus-gaming-vs-lgd-gaming-2026-09-08",
+  "stage": "LPL/2026 Season/Grand Finals",
+  "scheduled_at": "2026-09-08T09:00:00",
+  "team1": {
+    "name": "Invictus Gaming",
+    "page": "Invictus Gaming",
+    "short": "iG",
+    "image": "Invictus Gaminglogo profile.png"
+  },
+  "team2": {
+    "name": "LGD Gaming",
+    "page": "LGD Gaming",
+    "short": "LGD",
+    "image": "LGD_logo.png"
+  },
+  "team1_score": 3,
+  "team2_score": 0,
+  "winner": 1,
+  "best_of": 5,
+  "games": [
+    {
+      "game_id": "LPL/2026 Season/Grand Finals_Round 3_1_1",
+      "n": 1,
+      "played_at": "2026-09-08T09:15:00",
+      "duration_seconds": 1618,
+      "patch": "26.17",
+      "winner": 2,
+      "vod": null,
+      "first_blood_side": null,
+      "draft": {
+        "phase": null,
+        "team1": {
+          "bans": [
+            "Jarvan IV",
+            "Vi",
+            "Caitlyn",
+            "Orianna",
+            "Renekton"
+          ],
+          "picks": [
+            "Karma",
+            "Ezreal",
+            "Ryze",
+            "Pantheon",
+            "Ambessa"
+          ],
+          "roles": [
+            "Support",
+            "Bot",
+            "Mid",
+            "Jungle",
+            "Top"
+          ]
+        },
+        "team2": {
+          "bans": [
+            "Cassiopeia",
+            "Nocturne",
+            "Olaf",
+            "Lee Sin",
+            "Qiyana"
+          ],
+          "picks": [
+            "Ashe",
+            "Seraphine",
+            "Naafiri",
+            "Syndra",
+            "Gnar"
+          ],
+          "roles": [
+            "Bot",
+            "Support",
+            "Jungle",
+            "Mid",
+            "Top"
+          ]
+        },
+        "first_pick": "LGD Gaming",
+        "is_complete": true,
+        "switched_sides": false
+      },
+      "teams": [
+        {
+          "side": 1,
+          "team": {
+            "name": "LGD Gaming",
+            "page": "LGD Gaming",
+            "short": "LGD",
+            "image": "LGD_logo.png"
+          },
+          "is_winner": false,
+          "bans": [
+            "Jarvan IV",
+            "Vi",
+            "Caitlyn",
+            "Orianna",
+            "Renekton"
+          ],
+          "picks": [
+            "Ambessa",
+            "Pantheon",
+            "Ryze",
+            "Ezreal",
+            "Karma"
+          ],
+          "kills": 4,
+          "gold": 43809,
+          "towers": 1,
+          "inhibitors": 0,
+          "barons": 0,
+          "dragons": 0,
+          "drakes": [],
+          "rift_heralds": 1,
+          "void_grubs": 0,
+          "atakhans": null,
+          "players": [
+            {
+              "role": "Top",
+              "role_number": 1,
+              "name": "Burdol",
+              "player_page": "Burdol",
+              "champion": "Ambessa",
+              "kills": 2,
+              "deaths": 4,
+              "assists": 0,
+              "gold": 8785,
+              "cs": 201,
+              "damage": 12027,
+              "vision": 30,
+              "pentakills": 0,
+              "items": [
+                "Sterak's Gage",
+                "Eclipse",
+                "Plated Steelcaps",
+                "Long Sword",
+                "Refillable Potion",
+                ""
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Teleport",
+                "Flash"
+              ],
+              "keystone": "Electrocute",
+              "primary_tree": "Domination",
+              "secondary_tree": "Resolve",
+              "runes": [
+                "Electrocute",
+                "Sudden Impact",
+                "Sixth Sense",
+                "Ultimate Hunter",
+                "Shield Bash",
+                "Second Wind",
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Jungle",
+              "role_number": 2,
+              "name": "Heng",
+              "player_page": "Heng",
+              "champion": "Pantheon",
+              "kills": 1,
+              "deaths": 4,
+              "assists": 2,
+              "gold": 9071,
+              "cs": 183,
+              "damage": 6719,
+              "vision": 27,
+              "pentakills": 0,
+              "items": [
+                "Sundered Sky",
+                "Black Cleaver",
+                "Mercury's Treads",
+                "Long Sword",
+                "Cloth Armor",
+                "Control Ward"
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Smite"
+              ],
+              "keystone": "Conqueror",
+              "primary_tree": "Precision",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Conqueror",
+                "Triumph",
+                "Legend: Haste",
+                "Coup de Grace",
+                "Magical Footwear",
+                "Cosmic Insight",
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Mid",
+              "role_number": 3,
+              "name": "Tangyuan",
+              "player_page": "Tangyuan",
+              "champion": "Ryze",
+              "kills": 1,
+              "deaths": 3,
+              "assists": 1,
+              "gold": 10168,
+              "cs": 266,
+              "damage": 11767,
+              "vision": 36,
+              "pentakills": 0,
+              "items": [
+                "Seraph's Embrace",
+                "Rod of Ages",
+                "Chainlaced Crushers",
+                "Lost Chapter",
+                "Blasting Wand",
+                "Doran's Ring"
+              ],
+              "trinket": "Farsight Alteration",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Ghost",
+                "Flash"
+              ],
+              "keystone": "Deathfire Touch",
+              "primary_tree": "Sorcery",
+              "secondary_tree": "Resolve",
+              "runes": [
+                "Deathfire Touch",
+                "Manaflow Band",
+                "Celerity",
+                "Scorch",
+                "Second Wind",
+                "Unflinching",
+                "Attack Speed",
+                "Move Speed",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Bot",
+              "role_number": 4,
+              "name": "Shaoye",
+              "player_page": "Shaoye",
+              "champion": "Ezreal",
+              "kills": 0,
+              "deaths": 3,
+              "assists": 2,
+              "gold": 9645,
+              "cs": 231,
+              "damage": 10573,
+              "vision": 32,
+              "pentakills": 0,
+              "items": [
+                "Trinity Force",
+                "Muramana",
+                "Doran's Bow",
+                "Ruby Crystal",
+                "Control Ward",
+                ""
+              ],
+              "trinket": "Farsight Alteration",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Cleanse"
+              ],
+              "keystone": "Lethal Tempo",
+              "primary_tree": "Precision",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Lethal Tempo",
+                "Presence of Mind",
+                "Legend: Haste",
+                "Cut Down",
+                "Cash Back",
+                "Cosmic Insight",
+                "Attack Speed",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Support",
+              "role_number": 5,
+              "name": "Crisp",
+              "player_page": "Crisp",
+              "champion": "Karma",
+              "kills": 0,
+              "deaths": 6,
+              "assists": 3,
+              "gold": 6140,
+              "cs": 32,
+              "damage": 3991,
+              "vision": 101,
+              "pentakills": 0,
+              "items": [
+                "Mikael's Blessing",
+                "Ionian Boots of Lucidity",
+                "Dream Maker",
+                "Ruby Crystal",
+                "Glowing Mote",
+                "Glowing Mote"
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Heal"
+              ],
+              "keystone": "Summon Aery",
+              "primary_tree": "Sorcery",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Summon Aery",
+                "Nimbus Cloak",
+                "Transcendence",
+                "Scorch",
+                "Magical Footwear",
+                "Cosmic Insight",
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            }
+          ]
+        },
+        {
+          "side": 2,
+          "team": {
+            "name": "Invictus Gaming",
+            "page": "Invictus Gaming",
+            "short": "iG",
+            "image": "Invictus Gaminglogo profile.png"
+          },
+          "is_winner": true,
+          "bans": [
+            "Cassiopeia",
+            "Nocturne",
+            "Olaf",
+            "Lee Sin",
+            "Qiyana"
+          ],
+          "picks": [
+            "Gnar",
+            "Naafiri",
+            "Syndra",
+            "Ashe",
+            "Seraphine"
+          ],
+          "kills": 20,
+          "gold": 59699,
+          "towers": 10,
+          "inhibitors": 2,
+          "barons": 1,
+          "dragons": 4,
+          "drakes": [],
+          "rift_heralds": 0,
+          "void_grubs": 3,
+          "atakhans": null,
+          "players": [
+            {
+              "role": "Top",
+              "role_number": 1,
+              "name": "TheShy",
+              "player_page": "TheShy",
+              "champion": "Gnar",
+              "kills": 2,
+              "deaths": 2,
+              "assists": 5,
+              "gold": 10761,
+              "cs": 256,
+              "damage": 15225,
+              "vision": 49,
+              "pentakills": 0,
+              "items": [
+                "Trinity Force",
+                "Sterak's Gage",
+                "Plated Steelcaps",
+                "Cull",
+                "Doran's Blade",
+                ""
+              ],
+              "trinket": "Stealth Ward",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Teleport"
+              ],
+              "keystone": "Lethal Tempo",
+              "primary_tree": "Precision",
+              "secondary_tree": "Resolve",
+              "runes": [
+                "Lethal Tempo",
+                "Absorb Life",
+                "Legend: Alacrity",
+                "Cut Down",
+                "Bone Plating",
+                "Overgrowth",
+                "Attack Speed",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Jungle",
+              "role_number": 2,
+              "name": "Wei",
+              "player_page": "Wei (Yan Yang-Wei)",
+              "champion": "Naafiri",
+              "kills": 7,
+              "deaths": 1,
+              "assists": 8,
+              "gold": 12867,
+              "cs": 200,
+              "damage": 18351,
+              "vision": 49,
+              "pentakills": 0,
+              "items": [
+                "Voltaic Cyclosword",
+                "Black Cleaver",
+                "Serpent's Fang",
+                "Steel Sigil",
+                "Pickaxe",
+                "Slightly Magical Footwear"
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Smite",
+                "Flash"
+              ],
+              "keystone": "Conqueror",
+              "primary_tree": "Precision",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Conqueror",
+                "Triumph",
+                "Legend: Haste",
+                "Coup de Grace",
+                "Magical Footwear",
+                "Cosmic Insight",
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Mid",
+              "role_number": 3,
+              "name": "Rookie",
+              "player_page": "Rookie",
+              "champion": "Syndra",
+              "kills": 6,
+              "deaths": 0,
+              "assists": 6,
+              "gold": 12730,
+              "cs": 258,
+              "damage": 20296,
+              "vision": 51,
+              "pentakills": 0,
+              "items": [
+                "Blackfire Torch",
+                "Hextech Rocketbelt",
+                "Shattered Armguard",
+                "Mejai's Soulstealer",
+                "Blighting Jewel",
+                "Crimson Lucidity"
+              ],
+              "trinket": "Farsight Alteration",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Teleport",
+                "Flash"
+              ],
+              "keystone": "Arcane Comet",
+              "primary_tree": "Sorcery",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Arcane Comet",
+                "Manaflow Band",
+                "Transcendence",
+                "Scorch",
+                "Triple Tonic",
+                "Cosmic Insight",
+                "Attack Speed",
+                "Move Speed",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Bot",
+              "role_number": 4,
+              "name": "JiaQi",
+              "player_page": "JiaQi",
+              "champion": "Ashe",
+              "kills": 5,
+              "deaths": 0,
+              "assists": 10,
+              "gold": 14959,
+              "cs": 277,
+              "damage": 19238,
+              "vision": 56,
+              "pentakills": 0,
+              "items": [
+                "Infinity Edge",
+                "Hexoptics C44",
+                "Phantom Dancer",
+                "Last Whisper",
+                "Executioner's Calling",
+                "Doran's Bow"
+              ],
+              "trinket": "Farsight Alteration",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Barrier"
+              ],
+              "keystone": "Lethal Tempo",
+              "primary_tree": "Precision",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Lethal Tempo",
+                "Presence of Mind",
+                "Legend: Bloodline",
+                "Cut Down",
+                "Cash Back",
+                "Cosmic Insight",
+                "Attack Speed",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Support",
+              "role_number": 5,
+              "name": "Meiko",
+              "player_page": "Meiko",
+              "champion": "Seraphine",
+              "kills": 0,
+              "deaths": 1,
+              "assists": 19,
+              "gold": 8382,
+              "cs": 28,
+              "damage": 6519,
+              "vision": 105,
+              "pentakills": 0,
+              "items": [
+                "Mikael's Blessing",
+                "Moonstone Renewer",
+                "Ionian Boots of Lucidity",
+                "Forbidden Idol",
+                "Dream Maker",
+                "Tear of the Goddess"
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Heal"
+              ],
+              "keystone": "Summon Aery",
+              "primary_tree": "Sorcery",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Summon Aery",
+                "Nimbus Cloak",
+                "Transcendence",
+                "Scorch",
+                "Magical Footwear",
+                "Cosmic Insight",
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            }
+          ]
+        }
+      ],
+      "timeline": null
+    },
+    {
+      "game_id": "LPL/2026 Season/Grand Finals_Round 3_1_2",
+      "n": 2,
+      "played_at": "2026-09-08T10:06:00",
+      "duration_seconds": 1530,
+      "patch": "26.17",
+      "winner": 1,
+      "vod": null,
+      "first_blood_side": null,
+      "draft": {
+        "phase": null,
+        "team1": {
+          "bans": [
+            "Akali",
+            "Locke",
+            "Vi",
+            "Maokai",
+            "Ahri"
+          ],
+          "picks": [
+            "Lulu",
+            "Yunara",
+            "Jarvan IV",
+            "Trundle",
+            "Aurora"
+          ],
+          "roles": [
+            "Support",
+            "Bot",
+            "Jungle",
+            "Top",
+            "Mid"
+          ]
+        },
+        "team2": {
+          "bans": [
+            "Cassiopeia",
+            "Nocturne",
+            "Orianna",
+            "Kled",
+            "Rumble"
+          ],
+          "picks": [
+            "Olaf",
+            "Lucian",
+            "Milio",
+            "Qiyana",
+            "Galio"
+          ],
+          "roles": [
+            "Top",
+            "Bot",
+            "Support",
+            "Jungle",
+            "Mid"
+          ]
+        },
+        "first_pick": "Invictus Gaming",
+        "is_complete": true,
+        "switched_sides": false
+      },
+      "teams": [
+        {
+          "side": 1,
+          "team": {
+            "name": "Invictus Gaming",
+            "page": "Invictus Gaming",
+            "short": "iG",
+            "image": "Invictus Gaminglogo profile.png"
+          },
+          "is_winner": true,
+          "bans": [
+            "Akali",
+            "Locke",
+            "Vi",
+            "Maokai",
+            "Ahri"
+          ],
+          "picks": [
+            "Trundle",
+            "Jarvan IV",
+            "Aurora",
+            "Yunara",
+            "Lulu"
+          ],
+          "kills": 27,
+          "gold": 59444,
+          "towers": 10,
+          "inhibitors": 2,
+          "barons": 1,
+          "dragons": 3,
+          "drakes": [],
+          "rift_heralds": 1,
+          "void_grubs": 1,
+          "atakhans": null,
+          "players": [
+            {
+              "role": "Top",
+              "role_number": 1,
+              "name": "TheShy",
+              "player_page": "TheShy",
+              "champion": "Trundle",
+              "kills": 4,
+              "deaths": 1,
+              "assists": 12,
+              "gold": 11228,
+              "cs": 201,
+              "damage": 15378,
+              "vision": 28,
+              "pentakills": 0,
+              "items": [
+                "Trinity Force",
+                "Sterak's Gage",
+                "Plated Steelcaps",
+                "Warden's Mail",
+                "Giant's Belt",
+                "Doran's Blade"
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Exhaust"
+              ],
+              "keystone": "Lethal Tempo",
+              "primary_tree": "Precision",
+              "secondary_tree": "Resolve",
+              "runes": [
+                "Lethal Tempo",
+                "Triumph",
+                "Legend: Alacrity",
+                "Last Stand",
+                "Bone Plating",
+                "Unflinching",
+                "Attack Speed",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Jungle",
+              "role_number": 2,
+              "name": "Wei",
+              "player_page": "Wei (Yan Yang-Wei)",
+              "champion": "Jarvan IV",
+              "kills": 6,
+              "deaths": 3,
+              "assists": 19,
+              "gold": 12535,
+              "cs": 174,
+              "damage": 17540,
+              "vision": 55,
+              "pentakills": 0,
+              "items": [
+                "Guardian Angel",
+                "Sundered Sky",
+                "Black Cleaver",
+                "Plated Steelcaps",
+                "Long Sword",
+                ""
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Smite",
+                "Flash"
+              ],
+              "keystone": "Conqueror",
+              "primary_tree": "Precision",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Conqueror",
+                "Triumph",
+                "Legend: Haste",
+                "Cut Down",
+                "Magical Footwear",
+                "Cosmic Insight",
+                "Attack Speed",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Mid",
+              "role_number": 3,
+              "name": "Rookie",
+              "player_page": "Rookie",
+              "champion": "Aurora",
+              "kills": 10,
+              "deaths": 2,
+              "assists": 6,
+              "gold": 12290,
+              "cs": 218,
+              "damage": 25719,
+              "vision": 24,
+              "pentakills": 0,
+              "items": [
+                "Rabadon's Deathcap",
+                "Liandry's Torment",
+                "Hextech Rocketbelt",
+                "Crimson Lucidity",
+                "Dark Seal",
+                "Control Ward"
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Teleport",
+                "Flash"
+              ],
+              "keystone": "Electrocute",
+              "primary_tree": "Domination",
+              "secondary_tree": "Sorcery",
+              "runes": [
+                "Electrocute",
+                "Sudden Impact",
+                "Sixth Sense",
+                "Ultimate Hunter",
+                "Manaflow Band",
+                "Scorch",
+                "Attack Speed",
+                "Move Speed",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Bot",
+              "role_number": 4,
+              "name": "JiaQi",
+              "player_page": "JiaQi",
+              "champion": "Yunara",
+              "kills": 5,
+              "deaths": 5,
+              "assists": 11,
+              "gold": 14789,
+              "cs": 259,
+              "damage": 27330,
+              "vision": 24,
+              "pentakills": 0,
+              "items": [
+                "Kraken Slayer",
+                "Mortal Reminder",
+                "Runaan's Hurricane",
+                "B. F. Sword",
+                "Cloak of Agility",
+                "Doran's Bow"
+              ],
+              "trinket": "Farsight Alteration",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Exhaust"
+              ],
+              "keystone": "Lethal Tempo",
+              "primary_tree": "Precision",
+              "secondary_tree": "Resolve",
+              "runes": [
+                "Lethal Tempo",
+                "Triumph",
+                "Legend: Bloodline",
+                "Cut Down",
+                "Bone Plating",
+                "Shield Bash",
+                "Attack Speed",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Support",
+              "role_number": 5,
+              "name": "Meiko",
+              "player_page": "Meiko",
+              "champion": "Lulu",
+              "kills": 2,
+              "deaths": 0,
+              "assists": 20,
+              "gold": 8602,
+              "cs": 29,
+              "damage": 8655,
+              "vision": 86,
+              "pentakills": 0,
+              "items": [
+                "Knight's Vow",
+                "Ardent Censer",
+                "Ionian Boots of Lucidity",
+                "Kindlegem",
+                "Forbidden Idol",
+                "Dream Maker"
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Heal"
+              ],
+              "keystone": "Summon Aery",
+              "primary_tree": "Sorcery",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Summon Aery",
+                "Nimbus Cloak",
+                "Transcendence",
+                "Scorch",
+                "Magical Footwear",
+                "Cosmic Insight",
+                "Attack Speed",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            }
+          ]
+        },
+        {
+          "side": 2,
+          "team": {
+            "name": "LGD Gaming",
+            "page": "LGD Gaming",
+            "short": "LGD",
+            "image": "LGD_logo.png"
+          },
+          "is_winner": false,
+          "bans": [
+            "Cassiopeia",
+            "Nocturne",
+            "Orianna",
+            "Kled",
+            "Rumble"
+          ],
+          "picks": [
+            "Olaf",
+            "Qiyana",
+            "Galio",
+            "Lucian",
+            "Milio"
+          ],
+          "kills": 11,
+          "gold": 44768,
+          "towers": 0,
+          "inhibitors": 0,
+          "barons": 0,
+          "dragons": 1,
+          "drakes": [],
+          "rift_heralds": 0,
+          "void_grubs": 2,
+          "atakhans": null,
+          "players": [
+            {
+              "role": "Top",
+              "role_number": 1,
+              "name": "Burdol",
+              "player_page": "Burdol",
+              "champion": "Olaf",
+              "kills": 1,
+              "deaths": 4,
+              "assists": 3,
+              "gold": 8208,
+              "cs": 205,
+              "damage": 13803,
+              "vision": 21,
+              "pentakills": 0,
+              "items": [
+                "Stridebreaker",
+                "Experimental Hexplate",
+                "Plated Steelcaps",
+                "",
+                "",
+                ""
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Exhaust",
+                "Flash"
+              ],
+              "keystone": "Conqueror",
+              "primary_tree": "Precision",
+              "secondary_tree": "Resolve",
+              "runes": [
+                "Conqueror",
+                "Triumph",
+                "Legend: Alacrity",
+                "Last Stand",
+                "Bone Plating",
+                "Unflinching",
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Jungle",
+              "role_number": 2,
+              "name": "Heng",
+              "player_page": "Heng",
+              "champion": "Qiyana",
+              "kills": 2,
+              "deaths": 8,
+              "assists": 4,
+              "gold": 9274,
+              "cs": 158,
+              "damage": 10024,
+              "vision": 26,
+              "pentakills": 0,
+              "items": [
+                "Voltaic Cyclosword",
+                "Profane Hydra",
+                "Serrated Dirk",
+                "Pickaxe",
+                "Boots",
+                "Control Ward"
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Smite"
+              ],
+              "keystone": "First Strike",
+              "primary_tree": "Inspiration",
+              "secondary_tree": "Domination",
+              "runes": [
+                "First Strike",
+                "Cash Back",
+                "Triple Tonic",
+                "Cosmic Insight",
+                "Sudden Impact",
+                "Treasure Hunter",
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Mid",
+              "role_number": 3,
+              "name": "Tangyuan",
+              "player_page": "Tangyuan",
+              "champion": "Galio",
+              "kills": 3,
+              "deaths": 6,
+              "assists": 3,
+              "gold": 8989,
+              "cs": 196,
+              "damage": 15914,
+              "vision": 20,
+              "pentakills": 0,
+              "items": [
+                "Hextech Rocketbelt",
+                "Imperial Mandate",
+                "Seeker's Armguard",
+                "Crimson Lucidity",
+                "Doran's Ring",
+                "Dark Seal"
+              ],
+              "trinket": "Farsight Alteration",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Teleport",
+                "Flash"
+              ],
+              "keystone": "Stormraider's Surge",
+              "primary_tree": "Sorcery",
+              "secondary_tree": "Resolve",
+              "runes": [
+                "Stormraider's Surge",
+                "Manaflow Band",
+                "Transcendence",
+                "Scorch",
+                "Second Wind",
+                "Overgrowth",
+                "Adaptive Force",
+                "Move Speed",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Bot",
+              "role_number": 4,
+              "name": "Shaoye",
+              "player_page": "Shaoye",
+              "champion": "Lucian",
+              "kills": 5,
+              "deaths": 6,
+              "assists": 5,
+              "gold": 11931,
+              "cs": 223,
+              "damage": 20639,
+              "vision": 29,
+              "pentakills": 0,
+              "items": [
+                "Lord Dominik's Regards",
+                "Essence Reaver",
+                "Navori Flickerblade",
+                "Pickaxe",
+                "Cloak of Agility",
+                "Doran's Bow"
+              ],
+              "trinket": "Farsight Alteration",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Barrier"
+              ],
+              "keystone": "Press the Attack",
+              "primary_tree": "Precision",
+              "secondary_tree": "Resolve",
+              "runes": [
+                "Press the Attack",
+                "Presence of Mind",
+                "Legend: Bloodline",
+                "Cut Down",
+                "Shield Bash",
+                "Bone Plating",
+                "Attack Speed",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Support",
+              "role_number": 5,
+              "name": "Crisp",
+              "player_page": "Crisp",
+              "champion": "Milio",
+              "kills": 0,
+              "deaths": 3,
+              "assists": 10,
+              "gold": 6366,
+              "cs": 32,
+              "damage": 4475,
+              "vision": 69,
+              "pentakills": 0,
+              "items": [
+                "Ardent Censer",
+                "Shurelya's Battlesong",
+                "Ionian Boots of Lucidity",
+                "Dream Maker",
+                "",
+                ""
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Heal"
+              ],
+              "keystone": "Summon Aery",
+              "primary_tree": "Sorcery",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Summon Aery",
+                "Nimbus Cloak",
+                "Transcendence",
+                "Waterwalking",
+                "Magical Footwear",
+                "Cosmic Insight",
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            }
+          ]
+        }
+      ],
+      "timeline": null
+    },
+    {
+      "game_id": "LPL/2026 Season/Grand Finals_Round 3_1_3",
+      "n": 3,
+      "played_at": "2026-09-08T10:55:00",
+      "duration_seconds": 1665,
+      "patch": "26.17",
+      "winner": 1,
+      "vod": null,
+      "first_blood_side": null,
+      "draft": {
+        "phase": null,
+        "team1": {
+          "bans": [
+            "Akali",
+            "Locke",
+            "Vi",
+            "Yone",
+            "Tristana"
+          ],
+          "picks": [
+            "Orianna",
+            "Aphelios",
+            "Thresh",
+            "Skarner",
+            "Rumble"
+          ],
+          "roles": [
+            "Mid",
+            "Bot",
+            "Support",
+            "Jungle",
+            "Top"
+          ]
+        },
+        "team2": {
+          "bans": [
+            "Cassiopeia",
+            "Nocturne",
+            "Caitlyn",
+            "Wukong",
+            "Lee Sin"
+          ],
+          "picks": [
+            "Maokai",
+            "Kalista",
+            "Renata Glasc",
+            "Taliyah",
+            "Camille"
+          ],
+          "roles": [
+            "Jungle",
+            "Bot",
+            "Support",
+            "Mid",
+            "Top"
+          ]
+        },
+        "first_pick": "Invictus Gaming",
+        "is_complete": true,
+        "switched_sides": false
+      },
+      "teams": [
+        {
+          "side": 1,
+          "team": {
+            "name": "Invictus Gaming",
+            "page": "Invictus Gaming",
+            "short": "iG",
+            "image": "Invictus Gaminglogo profile.png"
+          },
+          "is_winner": true,
+          "bans": [
+            "Akali",
+            "Locke",
+            "Vi",
+            "Yone",
+            "Tristana"
+          ],
+          "picks": [
+            "Rumble",
+            "Skarner",
+            "Orianna",
+            "Aphelios",
+            "Thresh"
+          ],
+          "kills": 16,
+          "gold": 55686,
+          "towers": 9,
+          "inhibitors": 1,
+          "barons": 1,
+          "dragons": 1,
+          "drakes": [],
+          "rift_heralds": 1,
+          "void_grubs": 3,
+          "atakhans": null,
+          "players": [
+            {
+              "role": "Top",
+              "role_number": 1,
+              "name": "TheShy",
+              "player_page": "TheShy",
+              "champion": "Rumble",
+              "kills": 3,
+              "deaths": 3,
+              "assists": 8,
+              "gold": 10777,
+              "cs": 209,
+              "damage": 20963,
+              "vision": 42,
+              "pentakills": 0,
+              "items": [
+                "Zhonya's Hourglass",
+                "Liandry's Torment",
+                "Sorcerer's Shoes",
+                "Doran's Ring",
+                "Dark Seal",
+                ""
+              ],
+              "trinket": "Farsight Alteration",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Teleport"
+              ],
+              "keystone": "Deathfire Touch",
+              "primary_tree": "Sorcery",
+              "secondary_tree": "Resolve",
+              "runes": [
+                "Deathfire Touch",
+                "Nimbus Cloak",
+                "Celerity",
+                "Scorch",
+                "Bone Plating",
+                "Unflinching",
+                "Ability Haste",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Jungle",
+              "role_number": 2,
+              "name": "Wei",
+              "player_page": "Wei (Yan Yang-Wei)",
+              "champion": "Skarner",
+              "kills": 0,
+              "deaths": 0,
+              "assists": 12,
+              "gold": 10152,
+              "cs": 181,
+              "damage": 9735,
+              "vision": 61,
+              "pentakills": 0,
+              "items": [
+                "Spirit Visage",
+                "Protoplasm Harness",
+                "Mercury's Treads",
+                "Negatron Cloak",
+                "Kindlegem",
+                ""
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Smite",
+                "Flash"
+              ],
+              "keystone": "Grasp of the Undying",
+              "primary_tree": "Resolve",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Grasp of the Undying",
+                "Shield Bash",
+                "Conditioning",
+                "Unflinching",
+                "Magical Footwear",
+                "Cosmic Insight",
+                "Attack Speed",
+                "Health Scaling",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Mid",
+              "role_number": 3,
+              "name": "Rookie",
+              "player_page": "Rookie",
+              "champion": "Orianna",
+              "kills": 3,
+              "deaths": 3,
+              "assists": 9,
+              "gold": 11509,
+              "cs": 243,
+              "damage": 16720,
+              "vision": 42,
+              "pentakills": 0,
+              "items": [
+                "Blackfire Torch",
+                "Hextech Rocketbelt",
+                "Blighting Jewel",
+                "Crimson Lucidity",
+                "Dark Seal",
+                ""
+              ],
+              "trinket": "Farsight Alteration",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Teleport",
+                "Flash"
+              ],
+              "keystone": "Arcane Comet",
+              "primary_tree": "Sorcery",
+              "secondary_tree": "Precision",
+              "runes": [
+                "Arcane Comet",
+                "Manaflow Band",
+                "Celerity",
+                "Scorch",
+                "Legend: Haste",
+                "Cut Down",
+                "Attack Speed",
+                "Move Speed",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Bot",
+              "role_number": 4,
+              "name": "JiaQi",
+              "player_page": "JiaQi",
+              "champion": "Aphelios",
+              "kills": 10,
+              "deaths": 3,
+              "assists": 1,
+              "gold": 15119,
+              "cs": 266,
+              "damage": 18098,
+              "vision": 30,
+              "pentakills": 0,
+              "items": [
+                "Infinity Edge",
+                "The Collector",
+                "Stormrazor",
+                "Doran's Bow",
+                "Long Sword",
+                ""
+              ],
+              "trinket": "Farsight Alteration",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Cleanse"
+              ],
+              "keystone": "Lethal Tempo",
+              "primary_tree": "Precision",
+              "secondary_tree": "Sorcery",
+              "runes": [
+                "Lethal Tempo",
+                "Triumph",
+                "Legend: Bloodline",
+                "Cut Down",
+                "Absolute Focus",
+                "Gathering Storm",
+                "Attack Speed",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Support",
+              "role_number": 5,
+              "name": "Meiko",
+              "player_page": "Meiko",
+              "champion": "Thresh",
+              "kills": 0,
+              "deaths": 1,
+              "assists": 15,
+              "gold": 8129,
+              "cs": 32,
+              "damage": 3844,
+              "vision": 99,
+              "pentakills": 0,
+              "items": [
+                "Mikael's Blessing",
+                "Knight's Vow",
+                "Boots of Swiftness",
+                "Celestial Opposition",
+                "Glowing Mote",
+                ""
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Heal"
+              ],
+              "keystone": "Glacial Augment",
+              "primary_tree": "Inspiration",
+              "secondary_tree": "Resolve",
+              "runes": [
+                "Glacial Augment",
+                "Magical Footwear",
+                "Biscuit Delivery",
+                "Cosmic Insight",
+                "Bone Plating",
+                "Unflinching",
+                "Ability Haste",
+                "Move Speed",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            }
+          ]
+        },
+        {
+          "side": 2,
+          "team": {
+            "name": "LGD Gaming",
+            "page": "LGD Gaming",
+            "short": "LGD",
+            "image": "LGD_logo.png"
+          },
+          "is_winner": false,
+          "bans": [
+            "Cassiopeia",
+            "Nocturne",
+            "Caitlyn",
+            "Wukong",
+            "Lee Sin"
+          ],
+          "picks": [
+            "Camille",
+            "Maokai",
+            "Taliyah",
+            "Kalista",
+            "Renata Glasc"
+          ],
+          "kills": 10,
+          "gold": 46507,
+          "towers": 0,
+          "inhibitors": 0,
+          "barons": 0,
+          "dragons": 3,
+          "drakes": [],
+          "rift_heralds": 0,
+          "void_grubs": 0,
+          "atakhans": null,
+          "players": [
+            {
+              "role": "Top",
+              "role_number": 1,
+              "name": "Burdol",
+              "player_page": "Burdol",
+              "champion": "Camille",
+              "kills": 3,
+              "deaths": 4,
+              "assists": 3,
+              "gold": 9239,
+              "cs": 183,
+              "damage": 13565,
+              "vision": 27,
+              "pentakills": 0,
+              "items": [
+                "Trinity Force",
+                "Sterak's Gage",
+                "Mercury's Treads",
+                "Doran's Shield",
+                "Long Sword",
+                "Cloth Armor"
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Teleport",
+                "Flash"
+              ],
+              "keystone": "Grasp of the Undying",
+              "primary_tree": "Resolve",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Grasp of the Undying",
+                "Shield Bash",
+                "Second Wind",
+                "Unflinching",
+                "Biscuit Delivery",
+                "Cosmic Insight",
+                "Attack Speed",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Jungle",
+              "role_number": 2,
+              "name": "Heng",
+              "player_page": "Heng",
+              "champion": "Maokai",
+              "kills": 1,
+              "deaths": 2,
+              "assists": 4,
+              "gold": 10721,
+              "cs": 207,
+              "damage": 10465,
+              "vision": 36,
+              "pentakills": 0,
+              "items": [
+                "Liandry's Torment",
+                "Bloodletter's Curse",
+                "Sorcerer's Shoes",
+                "Blasting Wand",
+                "Oblivion Orb",
+                "Kindlegem"
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Smite"
+              ],
+              "keystone": "First Strike",
+              "primary_tree": "Inspiration",
+              "secondary_tree": "Precision",
+              "runes": [
+                "First Strike",
+                "Cash Back",
+                "Triple Tonic",
+                "Cosmic Insight",
+                "Legend: Haste",
+                "Cut Down",
+                "Ability Haste",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Mid",
+              "role_number": 3,
+              "name": "Tangyuan",
+              "player_page": "Tangyuan",
+              "champion": "Taliyah",
+              "kills": 3,
+              "deaths": 1,
+              "assists": 6,
+              "gold": 9770,
+              "cs": 205,
+              "damage": 20973,
+              "vision": 42,
+              "pentakills": 0,
+              "items": [
+                "Blackfire Torch",
+                "Hextech Rocketbelt",
+                "Seeker's Armguard",
+                "Crimson Lucidity",
+                "Doran's Ring",
+                "Dark Seal"
+              ],
+              "trinket": "Farsight Alteration",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Ghost",
+                "Flash"
+              ],
+              "keystone": "Arcane Comet",
+              "primary_tree": "Sorcery",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Arcane Comet",
+                "Manaflow Band",
+                "Transcendence",
+                "Scorch",
+                "Triple Tonic",
+                "Cosmic Insight",
+                "Attack Speed",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Bot",
+              "role_number": 4,
+              "name": "Shaoye",
+              "player_page": "Shaoye",
+              "champion": "Kalista",
+              "kills": 2,
+              "deaths": 5,
+              "assists": 2,
+              "gold": 9969,
+              "cs": 221,
+              "damage": 8778,
+              "vision": 37,
+              "pentakills": 0,
+              "items": [
+                "Guinsoo's Rageblade",
+                "Statikk Shiv",
+                "Hearthbound Axe",
+                "Recurve Bow",
+                "Doran's Bow",
+                "Control Ward"
+              ],
+              "trinket": "Farsight Alteration",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Barrier"
+              ],
+              "keystone": "Lethal Tempo",
+              "primary_tree": "Precision",
+              "secondary_tree": "Domination",
+              "runes": [
+                "Lethal Tempo",
+                "Triumph",
+                "Legend: Alacrity",
+                "Cut Down",
+                "Sudden Impact",
+                "Treasure Hunter",
+                "Attack Speed",
+                "Adaptive Force",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            },
+            {
+              "role": "Support",
+              "role_number": 5,
+              "name": "Crisp",
+              "player_page": "Crisp",
+              "champion": "Renata Glasc",
+              "kills": 1,
+              "deaths": 4,
+              "assists": 5,
+              "gold": 6808,
+              "cs": 46,
+              "damage": 4328,
+              "vision": 113,
+              "pentakills": 0,
+              "items": [
+                "Mikael's Blessing",
+                "Ionian Boots of Lucidity",
+                "Kindlegem",
+                "Celestial Opposition",
+                "Null-Magic Mantle",
+                "Cloth Armor"
+              ],
+              "trinket": "Oracle Lens",
+              "role_bound_item": null,
+              "summoner_spells": [
+                "Flash",
+                "Heal"
+              ],
+              "keystone": "Guardian",
+              "primary_tree": "Resolve",
+              "secondary_tree": "Inspiration",
+              "runes": [
+                "Guardian",
+                "Shield Bash",
+                "Bone Plating",
+                "Unflinching",
+                "Magical Footwear",
+                "Cosmic Insight",
+                "Attack Speed",
+                "Move Speed",
+                "Health"
+              ],
+              "first_blood": false,
+              "gold_at_15": null,
+              "xp_at_15": null,
+              "cs_at_15": null
+            }
+          ]
+        }
+      ],
+      "timeline": null
+    }
+  ]
+}
