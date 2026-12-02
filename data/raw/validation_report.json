@@ -1,0 +1,21 @@
+{
+  "scope": "LPL 2026 Split 3 playoffs main bracket; excludes Knight's Road",
+  "counts": {
+    "teams": 8,
+    "players": 41,
+    "series": 12,
+    "games": 49,
+    "player_game_stats": 490
+  },
+  "validated": true,
+  "date_policy": "Date as supplied by PEM scheduled_at; source has no timezone offset",
+  "null_policy": "Blank CSV fields are unknown/SQL NULL, never zero",
+  "id_policy": "Deterministic local export IDs; import all tables together into empty staging tables",
+  "unavailable_fields": [
+    "Team_FoundedYear",
+    "Team_HeadquartersCity",
+    "Player_BirthDate",
+    "Player_Nationality",
+    "Player_DebutYear"
+  ]
+}

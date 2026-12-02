@@ -1,0 +1,99 @@
+{
+  "mysql_parser": "sqlglot 30.29.0",
+  "parsed_statement_counts": {
+    "00_preflight.sql": 5,
+    "01_create_tables.sql": 7,
+    "02_seed_data.sql": 8,
+    "03_validate_data.sql": 11,
+    "04_create_views.sql": 8,
+    "05_submission_checks.sql": 21
+  },
+  "offline_execution_engine": "SQLite after explicit MySQL-to-SQLite translation; not a MySQL server test",
+  "table_counts": {
+    "Team": 8,
+    "Player": 41,
+    "Series": 12,
+    "Game": 49,
+    "PlayerGameStats": 490
+  },
+  "view_counts": {
+    "vw_01_TeamRoster": 41,
+    "vw_02_SeriesGames": 49,
+    "vw_03_PlayerGamePerformance": 490,
+    "vw_04_GameCombatSummary": 49,
+    "vw_05_SeriesResults": 12,
+    "vw_06_PlayerAverages": 41,
+    "vw_07_ChampionSummary": 88
+  },
+  "view_base_tables": {
+    "vw_01_TeamRoster": [
+      "Player",
+      "Team"
+    ],
+    "vw_02_SeriesGames": [
+      "Game",
+      "Series"
+    ],
+    "vw_03_PlayerGamePerformance": [
+      "Player",
+      "PlayerGameStats"
+    ],
+    "vw_04_GameCombatSummary": [
+      "Game",
+      "PlayerGameStats"
+    ],
+    "vw_05_SeriesResults": [
+      "Game",
+      "Series",
+      "Team"
+    ],
+    "vw_06_PlayerAverages": [
+      "Game",
+      "Player",
+      "PlayerGameStats"
+    ],
+    "vw_07_ChampionSummary": [
+      "Game",
+      "Player",
+      "PlayerGameStats"
+    ]
+  },
+  "integrity_audits": "A01-A08 all zero rows",
+  "constraint_negative_tests_rejected": [
+    "orphan player FK",
+    "duplicate linking PK",
+    "duplicate series/game number",
+    "invalid boolean",
+    "same series teams",
+    "series winner not participant",
+    "completed game without duration",
+    "negative kills",
+    "damage share above 100",
+    "invalid position"
+  ],
+  "cross_table_mutation_tests_detected": [
+    "ineligible game winner",
+    "missing appearance",
+    "incomplete basic stat",
+    "contradictory BO5 winner"
+  ],
+  "independent_checks": {
+    "finals_score": [
+      "Bilibili Gaming",
+      "Anyone's Legend",
+      "1-3",
+      "Anyone's Legend"
+    ],
+    "finals_Knight_KDA": [
+      14,
+      11,
+      12
+    ],
+    "champion_pick_win_totals": [
+      490,
+      245
+    ]
+  },
+  "akira_executed": false,
+  "limitations": "MySQL grants, engine-specific CHECK/FK/index behavior, AUTO_INCREMENT, ENUM storage, collation, and server persistence must be verified on Akira."
+}
