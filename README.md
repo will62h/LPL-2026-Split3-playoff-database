@@ -1,105 +1,99 @@
-# 2026 LPL Split 3 Playoffs Match and Player Performance Database
+# LPL 2026 Playoffs Analytics
 
-A relational database and reproducible data pipeline for the **2026 LPL Split 3 main playoffs**, built by **Sheng Huang (William)** for LIS 464. It turns match pages into five related tables and seven SQL views for exploring rosters, series results, game statistics, player averages, and champion performance.
+**Data Engineering, Fearless Draft Strategy and Professional Player Scouting**
 
-## Project snapshot
+[中文](README_CN.md) · [Research reports](#research-reports) · [Getting started](#getting-started) · [Data access](DATA_SOURCES.md)
 
-| Coverage | Value |
-|---|---:|
-| Dates | August 29–September 13, 2026 |
-| Teams | 8 |
-| Players who appeared | 41 |
-| Best-of-five series | 12 |
-| Games | 49 |
-| Player appearances | 490 |
-| Physical fields / foreign keys / views | 33 / 8 / 7 |
+## Project overview
 
-The population includes the main playoff bracket only. Group-stage and Knights Road qualification series are excluded. Eight teams is the actual population, rather than an artificial ten-team sample.
+How often did teams pick a champion **while they still could**? Under Fearless Draft, a champion picked by either side becomes unavailable for the rest of the series. Counting appearances alone obscures how quickly the options change.
 
-## Database design
+This independent extension of a relational database course project reconstructs draft decisions in the 2026 LPL Split 3 main playoffs. It links final roles to pick order, checks SQL results against Python and uses sampled broadcast evidence to examine Knight's performance.
 
-![Final entity relationship diagram](docs/LIS464_ERD_Huang.png)
+## Key findings
 
-`Team`, `Player`, `Series`, and `Game` are entity tables. `PlayerGameStats` links players and games using a composite primary key. Team affiliations are fixed within the selected snapshot. Series scores are derived from game winners, avoiding a redundant score column.
+- **Ryze was picked mid 11 times.** Before game bans he was available for 34 team decisions. By the modeled mid pick, just 13 opportunities remained. Conditional selection rose from 32.4% to 84.6%.
+- **Mid picks moved later in Game 3.** First-rotation selections fell from 15/24 to 7/24 across the same twelve series. The decline persisted after removing each series in turn. Ryze, Orianna and Akali together accounted for eleven early picks in Game 2 and two in Game 3.
+- **Knight led eight mids in mean gold per minute and ranked fourth in damage per minute.** Omitting one series at a time moved his damage rank between second and eighth.
+- **A lead could disappear late.** Two of Knight's five matched 15-minute leads ended in defeats despite positive 25-minute readings. One later display was rounded. These observations identify review windows without attributing the outcome to an individual.
 
-The model uses primary and foreign keys, unique constraints, required fields, defaults, enums, and CHECK constraints. Additional validation queries detect cross-table problems such as ineligible winners and incomplete game lineups. These audits are not automatic triggers.
+## Project at a glance
 
-## Run the database
+| Scope | Verified research build |
+|---|---|
+| Tournament | 8 teams · 12 best-of-five series · 49 games |
+| Players | 41 players · 490 player-games · 98 mid appearances |
+| Draft | 490 picks · 490 bans · 94 observed champions |
+| Opportunity model | 6,269 eligible champion-decision pairs · 21 mid champions |
+| MySQL | 12 tables · 12 views · 4 migrations |
+| Video review | 11 Knight games · 38 timed checks · 22 late checkpoint slots |
 
-**Requirements:** MySQL **8.0.16+**, InnoDB, and MySQL Workbench or an equivalent SQL client. Python 3.10+ is needed only for the pipeline and offline checks. No database password is stored in this repository.
+## Dashboard preview
 
-1. Open a MySQL connection. For local development, run `sql/00_create_database.sql` once. On a managed course server, use your assigned empty schema instead and replace `lpl_playoffs` consistently in the SQL scripts.
-2. Run `sql/00_preflight.sql` and check the version, schema, and permissions.
-3. Run `sql/01_create_tables.sql`. It creates five tables and does not overwrite existing tables.
-4. Run `sql/02_seed_data.sql` in the same connection. **It deliberately leaves the transaction open.** Stop on any error.
-5. Run `sql/03_validate_data.sql` in that connection. A00 must show PASS for all five counts. A01–A08 must each return zero rows; those queries list violations. A09 reports intentional optional NULLs.
-6. If all checks pass, execute `COMMIT;`. Otherwise execute `ROLLBACK;` and investigate. Do not run DDL before making this decision: MySQL DDL implicitly commits transactions.
-7. After committing, run `sql/04_create_views.sql`, then `sql/05_submission_checks.sql`.
-8. Reconnect and repeat the count checks to verify persistence.
+Run the bilingual reading mode locally without downloading match records. The seven interactive pages, including draft replay and Knight scouting, require separately authorized inputs. Interface screenshots and figure exports are withheld pending review.
 
-The schema in this public package is `lpl_playoffs`. The historical course report names the original Akira schema; it is retained as an academic artifact and is not a connection configuration.
+## Research reports
 
-```sql
-USE lpl_playoffs;
-SELECT * FROM vw_05_SeriesResults ORDER BY Series_Date, Series_ID;
-SELECT * FROM vw_06_PlayerAverages
-ORDER BY Average_Kills DESC, Games_Played DESC, Player_ID;
+These are public-facing digests of the latest studies. Full PDFs contain private-review exhibits or row-level observations and remain with the authorized project.
+
+| Study | Main question | Editions |
+|---|---|---|
+| Mid-Lane Champion Priority and Draft Adaptation Under Fearless Draft | Which picks disappear as a series advances? | [English](reports/Meta_EN.md) · [中文](reports/Meta_CN.md) |
+| Knight Performance and Tactical Scouting | When did an income advantage persist? | [English](reports/Knight_EN.md) · [中文](reports/Knight_CN.md) |
+| Data Engineering and System Architecture | How can a reviewer reproduce a decision? | [English](reports/System_EN.md) · [中文](reports/System_CN.md) |
+
+
+## Technical architecture
+
+![Data sources, extraction, validation, database, views, analysis and outputs](assets/architecture/pipeline.svg)
+
+[Current ERD](assets/architecture/ERD.md) · [SQL migrations](sql/migrations) · [Python analysis](research/analysis.py) · [Database verification](research/meta51.py)
+
+## Methodology
+
+1. Match provider game identifiers to the fixed bracket. Verify each final pick against one player and one game. Check map color independently from first selection.
+2. At each eventual mid pick, subtract all earlier series picks, current bans and earlier picks from the observed pool. Clear bans between games. Conditional selection divides mid picks by remaining opportunities. Zero exposure is undefined.
+3. Compare SQL and pandas across seven result sets. Pair Game 2 and Game 3 within team and series, then omit both sides of a series together for sensitivity checks.
+4. Preserve integer readings, rounded strings, conflicting values, camera cuts and games ending before a checkpoint separately. Timed checks include off-camera intervals.
+
+## Getting started
+
+Use Python 3.12 from the repository root. Create a virtual environment and run only the activation line for your shell.
+
+```sh
+python -m venv .venv
+# Windows PowerShell
+.venv\Scripts\Activate.ps1
+# macOS or Linux
+source .venv/bin/activate
 ```
 
-## Seven analytical views
-
-| View | Question | Expected rows |
-|---|---|---:|
-| `vw_01_TeamRoster` | Who represents each team? | 41 |
-| `vw_02_SeriesGames` | Which games belong to each series? | 49 |
-| `vw_03_PlayerGamePerformance` | How did each player perform in each game? | 490 |
-| `vw_04_GameCombatSummary` | What were the combat totals per game? | 49 |
-| `vw_05_SeriesResults` | Who won each series and by what score? | 12 |
-| `vw_06_PlayerAverages` | What are each player's average statistics? | 41 |
-| `vw_07_ChampionSummary` | How often was each champion picked and did it win? | 88 |
-
-All seven views join at least two base tables. Views 5–7 join at least three, and multiple views use GROUP BY aggregation. View definitions are in `sql/04_create_views.sql`.
-
-## Reproduce and validate the pipeline
-
-```bash
+```sh
 python -m pip install -r requirements.txt
-python scripts/extract_pem.py --offline
-python scripts/prepare_data.py
-python scripts/verify_sql.py
+python -m pip check
+python -m pytest -q
+python -m streamlit run app.py
 ```
 
-The extractor uses only Python's standard library. The included structured JSON snapshots support offline extraction; full downloaded HTML pages are omitted. To fetch updated pages, run `python scripts/extract_pem.py --refresh`. The parser depends on PEM's page structure, so live extraction may need maintenance. The reviewed twelve-series allowlist remains fixed; this is not an automatic tournament discovery tool.
+Open the local URL printed by Streamlit. Stop with Ctrl+C. The preview and tests require no database credentials or match downloads.
 
-Extraction writes the original table exports to `data/raw`. Preparation applies the documented conservative metadata policy and writes `data/processed`, the seed SQL, and the data audit. Import the prepared snapshot as a complete set because IDs are local to this export. Do not append it blindly to an existing database.
+**Optional empty schema.** With MySQL Community Server 8.4 installed, run `python -m research.schema_check "<path-to-mysqld>"`. It creates an isolated temporary database, runs the DDL and migrations, checks object counts and shuts down.
 
-The verification script parses MySQL SQL and executes an explicitly translated SQLite model. It checks table/view counts, constraints, joins, and cross-table audits, including deliberate invalid records. It **does not substitute for a MySQL integration test** or verify permissions, engine-specific behavior, or server persistence. Results are recorded in `reports/offline_test_report.json`.
+**Authorized full workflow.** In a separate private copy, restore the verified inputs and run `python scripts/replay.py` before running database checks or the full dashboard. Follow the [reproduction guide](DATA_SOURCES.md) for the input manifest, loading, private tests and optional browser checks.
 
-## Data quality and limitations
+## Limitations
 
-- Core match data covers all 49 games and 490 appearances; each completed game has ten distinct players, five per team.
-- Missing optional metadata is represented by NULL, not zero. Six headquarters cities, one birthday, and six debut years are deliberately withheld.
-- Vampire has conflicting birthday sources. Debut years are historical research estimates, not certified first-match dates. Geographic bases are not automatically treated as headquarters.
-- `Game_Duration` is seconds. Damage share is a percentage from 0 to 100: `25.50` means 25.50 percent.
-- Source Game_ID 10 has a team-kill/opponent-death mismatch. Observed values are retained; the cause has not been independently established.
-- Cross-season transfers and roster history are outside this model.
+One bracket with repeated opponents cannot identify causal effects. Selection order is reconstructed from slots and final roles. All 49 games record a Cassiopeia ban, with no confirmed mechanism. The exact event hotfix is unknown. Only seven Knight GD@15 readings match across sources. One disputed reading remains unresolved. Exact XP and continuous wave histories are missing. Thirteen of eighteen readable late checkpoints are rounded.
 
-See [source notes](docs/SOURCES.md), [Chinese project summary](docs/PROJECT_SUMMARY_ZH.md), and [data audit](reports/data_audit.json).
+## Data sources and attribution
 
-## Repository layout
+PEM.LOL supplies match records. Games of Legends and RiftWise inform reconciliation. Riot Data Dragon supplies identifiers. EpicSkillshot broadcasts support manual review. [Sources, access and exclusions](DATA_SOURCES.md) · [Publication checklist](PUBLICATION_CHECKLIST.md) · [Release notes](RELEASE_NOTES_v1.0.0.md)
 
-```text
-sql/                    Ordered MySQL setup, seed, validation, and view scripts
-scripts/                Extraction, preparation, and offline verification
-scripts/cache/          Structured match snapshots for offline reproduction
-data/raw/               Original extracted CSV tables and provenance map
-data/processed/         Conservative SQL-ready CSV tables
-data/reference/         Public metadata research and field-level source links
-docs/                   Design report, ERD, dictionary, rules, and project notes
-reports/                Data audit and offline verification results
-.github/workflows/      Automated offline validation
-```
+The original coursework motivated the schema. Subsequent analysis, interface work and documentation were developed independently with AI-assisted implementation and editing. No endorsement by the university, teams or Riot Games is implied.
 
-## Attribution and reuse
+## Author
 
-Match statistics originate from [PEM.LOL](https://pem.lol/lpl/2026/split-3/matches). Team and player profiles use the public references listed in the research records. This repository is an educational analysis project, with no affiliation to PEM.LOL, Riot Games, or the LPL. Source data and game-related names remain subject to their respective owners' rights. No license for third-party data or assets is granted by this repository. No general software license has been selected; see `NOTICE.md`.
+**Sheng Huang**<br>
+University of Wisconsin–Madison<br>
+B.S. in Data Science<br>
+[GitHub · will62h](https://github.com/will62h)

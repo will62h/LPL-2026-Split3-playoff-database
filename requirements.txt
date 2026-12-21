@@ -1,1 +1,7 @@
 sqlglot==30.29.0
+pandas==3.0.1
+numpy==2.5.5
+pytest==9.2.0
+streamlit==1.68.0
+plotly==7.2.0
+mysql-connector-python==26.10.0

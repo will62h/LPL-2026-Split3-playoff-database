@@ -1,6 +1,6 @@
 """PEM.LOL LPL 2026 Split 3 playoffs -> five database CSV tables.
 
-Python 3.10+, standard library only. Run: py extract_pem.py
+Python 3.10+, standard library only. Run: python scripts/extract_pem.py --offline
 CSV blanks mean unknown/SQL NULL. IDs are local to this complete export.
 """
 import argparse
@@ -237,7 +237,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=BASE / "playoff_match_urls.csv")
     parser.add_argument("--out", type=Path, default=BASE.parent / "data/raw")
-    parser.add_argument("--offline", action="store_true", help="Use included structured JSON snapshots only")
+    parser.add_argument("--offline", action="store_true", help="Use authorized structured JSON snapshots only")
     parser.add_argument("--refresh", action="store_true", help="Download fresh HTML")
     args = parser.parse_args()
     require(not (args.offline and args.refresh), "--offline and --refresh cannot be combined")
@@ -264,7 +264,8 @@ def main():
         matches.append(m)
         # Retain only relevant match data, not all-time/H2H statistics.
         compact = {k: m[k] for k in ("slug", "stage", "scheduled_at", "team1", "team2", "team1_score", "team2_score", "winner", "best_of", "games")}
-        (cache / (slug + ".json")).write_text(json.dumps(compact, ensure_ascii=False, indent=2), encoding="utf-8")
+        if not args.offline:
+            (cache / (slug + ".json")).write_text(json.dumps(compact, ensure_ascii=False, indent=2), encoding="utf-8")
     write_csv(args.out / "playoff_match_urls.csv", ["match_slug", "match_url"], [{"match_slug": s, "match_url": PREFIX+s} for s in SLUGS])
     export(matches, args.out)
 

@@ -1,6 +1,6 @@
 """Offline checks only: MySQL parsing plus a translated SQLite execution model.
 
-This does NOT claim execution on MySQL/Akira, nor test MySQL grants, DESCRIBE,
+This does NOT claim execution on MySQL, nor test MySQL grants, DESCRIBE,
 indexes, ENUM storage, AUTO_INCREMENT, collation, or server CHECK support.
 """
 import csv
@@ -37,7 +37,7 @@ def sqlite_model(create):
 
 def main():
     parsed_counts = {}
-    for filename in ['00_preflight.sql','01_create_tables.sql','02_seed_data.sql','03_validate_data.sql','04_create_views.sql','05_submission_checks.sql']:
+    for filename in ['00_preflight.sql','01_create_tables.sql','02_seed_data.sql','03_validate_data.sql','04_create_views.sql']:
         statements = parsed(filename)
         assert not any(isinstance(x, exp.Command) for x in statements), f'Unparsed command: {filename}'
         parsed_counts[filename] = len(statements)
@@ -137,8 +137,8 @@ def main():
               'integrity_audits': 'A01-A08 all zero rows', 'constraint_negative_tests_rejected': rejected,
               'cross_table_mutation_tests_detected': detected,
               'independent_checks': {'finals_score': list(final), 'finals_Knight_KDA': list(knight), 'champion_pick_win_totals': [490,245]},
-              'akira_executed': False,
-              'limitations': 'MySQL grants, engine-specific CHECK/FK/index behavior, AUTO_INCREMENT, ENUM storage, collation, and server persistence must be verified on Akira.'}
+              'mysql_executed': False,
+              'limitations': 'MySQL grants, engine-specific CHECK/FK/index behavior, AUTO_INCREMENT, ENUM storage, collation, and server persistence must be verified on a MySQL server.'}
     (ROOT / 'reports/offline_test_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps(report,ensure_ascii=False,indent=2))
 

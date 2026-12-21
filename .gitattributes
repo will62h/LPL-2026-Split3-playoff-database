@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.pdf binary
+*.png binary
+*.zip binary
+*.xlsx binary
+*.docx binary
+scripts/cache/*.json -text
+data/reference/*.json -text

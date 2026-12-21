@@ -1,9 +1,5 @@
--- Seven required project queries, each saved as a persistent view.
--- Run after the seed transaction has been checked and committed.
--- CREATE VIEW is intentional: existing views are not silently overwritten.
 USE `lpl_playoffs`;
 
--- Q1: Which players represent each playoff team? Two base tables.
 CREATE SQL SECURITY INVOKER VIEW `vw_01_TeamRoster` AS
 SELECT t.Team_ID, t.Team_Name, t.Team_Abbreviation,
        p.Player_ID, p.Player_Name, p.Player_Position,
@@ -11,7 +7,6 @@ SELECT t.Team_ID, t.Team_Name, t.Team_Abbreviation,
 FROM `Player` AS p
 JOIN `Team` AS t ON t.Team_ID = p.Player_TeamID;
 
--- Q2: Which individual games belong to each series? Two base tables.
 CREATE SQL SECURITY INVOKER VIEW `vw_02_SeriesGames` AS
 SELECT s.Series_ID, s.Series_Date, s.Series_Status,
        g.Game_ID, g.Game_Number, g.Game_Duration,
@@ -20,7 +15,6 @@ SELECT s.Series_ID, s.Series_Date, s.Series_Status,
 FROM `Series` AS s
 JOIN `Game` AS g ON g.Game_SeriesID = s.Series_ID;
 
--- Q3: What did each player play and score in an individual game? Two tables.
 CREATE SQL SECURITY INVOKER VIEW `vw_03_PlayerGamePerformance` AS
 SELECT p.Player_ID, p.Player_Name, p.Player_Position,
        ps.PlayerGameStats_GameID AS Game_ID,
@@ -33,8 +27,6 @@ SELECT p.Player_ID, p.Player_Name, p.Player_Position,
 FROM `Player` AS p
 JOIN `PlayerGameStats` AS ps ON ps.PlayerGameStats_PlayerID = p.Player_ID;
 
--- Q4: What are total kills and average CS in each completed game?
--- Two tables, GROUP BY + aggregation. Does not assume kills equal deaths.
 CREATE SQL SECURITY INVOKER VIEW `vw_04_GameCombatSummary` AS
 SELECT g.Game_ID, g.Game_SeriesID, g.Game_Number, g.Game_Duration,
        COUNT(*) AS Player_Appearances,
@@ -46,8 +38,6 @@ JOIN `PlayerGameStats` AS ps ON ps.PlayerGameStats_GameID = g.Game_ID
 WHERE g.Game_Status = 'Completed'
 GROUP BY g.Game_ID, g.Game_SeriesID, g.Game_Number, g.Game_Duration;
 
--- Q5: Who won each series, and what was its derived score?
--- Three distinct base tables: Series, Team, Game (Team used three times).
 CREATE SQL SECURITY INVOKER VIEW `vw_05_SeriesResults` AS
 SELECT s.Series_ID, s.Series_Date,
        t1.Team_Name AS Team1, t2.Team_Name AS Team2,
@@ -68,8 +58,6 @@ LEFT JOIN `Game` AS g ON g.Game_SeriesID = s.Series_ID
 GROUP BY s.Series_ID, s.Series_Date, s.Series_Team1ID, s.Series_Team2ID,
          t1.Team_Name, t2.Team_Name, tw.Team_Name, s.Series_Status;
 
--- Q6: How do playoff players compare by per-game averages?
--- Three tables. KDA uses sums, not the average of individual-game ratios.
 CREATE SQL SECURITY INVOKER VIEW `vw_06_PlayerAverages` AS
 SELECT p.Player_ID, p.Player_Name, p.Player_Position,
        COUNT(*) AS Games_Played,
@@ -86,8 +74,6 @@ JOIN `Game` AS g ON g.Game_ID = ps.PlayerGameStats_GameID
 WHERE g.Game_Status = 'Completed'
 GROUP BY p.Player_ID, p.Player_Name, p.Player_Position;
 
--- Q7: Which champions were picked most, and what was their game win rate?
--- Three tables; fixed player-team affiliations apply only to this dataset.
 CREATE SQL SECURITY INVOKER VIEW `vw_07_ChampionSummary` AS
 SELECT ps.PlayerGameStats_ChampionPlayed AS Champion,
        COUNT(*) AS Picks,
@@ -100,5 +86,3 @@ JOIN `Player` AS p ON p.Player_ID = ps.PlayerGameStats_PlayerID
 JOIN `Game` AS g ON g.Game_ID = ps.PlayerGameStats_GameID
 WHERE g.Game_Status = 'Completed'
 GROUP BY ps.PlayerGameStats_ChampionPlayed;
-
--- Views do not guarantee row order: use ORDER BY when selecting from them.

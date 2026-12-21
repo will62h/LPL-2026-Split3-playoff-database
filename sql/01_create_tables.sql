@@ -1,7 +1,3 @@
--- LIS 464 | Sheng Huang (William) | LPL 2026 Split 3 main playoffs
--- Target: MySQL 8.0.16+ / InnoDB. Exactly four entities + one linking table.
--- Run once in an empty project schema. Existing objects cause an error.
--- No DROP/TRUNCATE, no disabled foreign-key checks, no replacement of user data.
 USE `lpl_playoffs`;
 SET NAMES utf8mb4;
 
@@ -98,8 +94,3 @@ CREATE TABLE `PlayerGameStats` (
     CONSTRAINT `ck_PlayerGameStats_CS` CHECK (`PlayerGameStats_CS` >= 0),
     CONSTRAINT `ck_PlayerGameStats_DamageShare` CHECK (`PlayerGameStats_DamageSharePct` BETWEEN 0.00 AND 100.00)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
--- Cross-table rules (eligible game winner, 10 players/game, 5 per team,
--- matching series/game results) are audited in 03_validate_data.sql.
--- These rules are NOT fully enforced by the foreign keys or CHECKs above.
--- Series_Score is derived in a view and is intentionally not stored.

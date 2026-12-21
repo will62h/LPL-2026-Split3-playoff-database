@@ -162,8 +162,6 @@ def main():
             '-- When counts pass and A01-A08 are empty, execute COMMIT;',
             '-- On any error/failing check, execute ROLLBACK; instead.', '']
     (OUT / '02_seed_data.sql').write_text('\n'.join(sql), encoding='utf-8')
-    queries = (OUT / '04_create_views.sql').read_text(encoding='utf-8')
-    (ROOT / 'docs/LIS464_query_Huang.txt').write_text(queries, encoding='utf-8')
     missing = {}
     for name, columns in [('teams', ['Team_FoundedYear','Team_HeadquartersCity']), ('players', ['Player_BirthDate','Player_Nationality','Player_DebutYear'])]:
         for col in columns:
@@ -173,9 +171,8 @@ def main():
               'source_comparisons': '49 games / 490 player appearances checked against cached PEM games JSON',
               'optional_null_counts': missing, 'withheld_debut_player_ids': sorted(map(int, withheld_debut)),
               'non_key_attribute_counts': {'Team': 5, 'Player': 5, 'Series': 2, 'Game': 3, 'PlayerGameStats': 6},
-              'team_minimum_exception': 'Only eight real playoff teams exist; keep eight and explain the real-case exception allowed by the requirement.',
               'advisory_source_observations': advisory, 'enrichment_provenance': changes,
-              'server_execution': 'Not connected to Akira. Must run and verify there before submission.'}
+              'server_execution': 'Separate database validation required.'}
     (ROOT / 'reports/data_audit.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
     print(json.dumps({k: report[k] for k in ['counts', 'optional_null_counts', 'advisory_source_observations']}, ensure_ascii=False, indent=2))
 
